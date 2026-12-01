@@ -11,12 +11,12 @@ int greenCount = 0;
 void StoreBlock(){
 
     LoadingAreaDobot(); //Move the Dobot to the Loading Area position
-
+    delay(2000);
     SuckOnDobot(); //Turn on the suction cup to pick up the object
     delay(2000);
 
     LoadingAreaUpDobot(); //Move the Dobot to the Loading Area Up position
-
+    delay(2000);
     ColourSensorPositionDobot(); //Move the Dobot to the Colour Sensor position to detect the colour of the object
     delay(1000);
 
@@ -34,28 +34,37 @@ void StoreBlock(){
             else if(redCount == 0)
             {
                 StorageBay1UpDobot();
+                delay(2000);
                 StorageBay1Dobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 StorageBay1UpDobot();
+                delay(2000);
                 redCount++;
             }
             else if(redCount == 1)
             {
                 StorageBay1UpDobot();
+                delay(2000);
                 StorageBay1Stack2Dobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 StorageBay1UpDobot();
+                delay(2000);
                 redCount++;
             }
             else if(redCount == 2)
             {
                 StorageBay1UpDobot();
+                delay(2000);
                 StorageBay1Stack3Dobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 StorageBay1UpDobot();
+                delay(2000);
                 redCount++;
             }
             break;
@@ -70,28 +79,37 @@ void StoreBlock(){
             else if(blueCount == 0)
             {
                 StorageBay2UpDobot();
+                delay(2000);
                 StorageBay2Dobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 StorageBay2UpDobot();
+                delay(2000);
                 blueCount++;
             }
             else if(blueCount == 1)
             {
                 StorageBay2UpDobot();
+                delay(2000);
                 StorageBay2Stack2Dobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 StorageBay2UpDobot();
+                delay(2000);
                 blueCount++;
             }
             else if(blueCount == 2)
             {
                 StorageBay2UpDobot();
+                delay(2000);
                 StorageBay2Stack3Dobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 StorageBay2UpDobot();
+                delay(2000);
                 blueCount++;
             }
             break;
@@ -106,28 +124,37 @@ void StoreBlock(){
             else if(greenCount == 0)
             {
                 StorageBay3UpDobot();
+                delay(2000);
                 StorageBay3Dobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 StorageBay3UpDobot();
+                delay(2000);
                 greenCount++;
             }
             else if(greenCount == 1)
             {
                 StorageBay3UpDobot();
+                delay(2000);
                 StorageBay3Stack2Dobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 StorageBay3UpDobot();
+                delay(2000);
                 greenCount++;
             }
             else if(greenCount == 2)
             {
                 StorageBay3UpDobot();
+                delay(2000);
                 StorageBay3Stack3Dobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 StorageBay3UpDobot();
+                delay(2000);
                 greenCount++;
             }
             break;
@@ -156,12 +183,17 @@ void RetrieveBlock(Colour retrieveColour)
             else if(redCount == 1)
             {
                 StorageBay1UpDobot();
+                delay(2000);
                 StorageBay1Dobot();
+                delay(2000);
                 SuckOnDobot();
                 delay(2000);
                 StorageBay1UpDobot();
+                delay(2000);
                 LoadingAreaUpDobot();
+                delay(2000);
                 LoadingAreaDobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 redCount--;
@@ -169,12 +201,17 @@ void RetrieveBlock(Colour retrieveColour)
             else if(redCount == 2)
             {
                 StorageBay1UpDobot();
+                delay(2000);
                 StorageBay1Stack2Dobot();
+                delay(2000);
                 SuckOnDobot();
                 delay(2000);
                 StorageBay1UpDobot();
+                delay(2000);
                 LoadingAreaUpDobot();
+                delay(2000);
                 LoadingAreaDobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 redCount--;
@@ -182,12 +219,17 @@ void RetrieveBlock(Colour retrieveColour)
             else if(redCount == 3)
             {
                 StorageBay1UpDobot();
+                delay(2000);
                 StorageBay1Stack3Dobot();
+                delay(2000);
                 SuckOnDobot();
                 delay(2000);
                 StorageBay1UpDobot();
+                delay(2000);
                 LoadingAreaUpDobot();
+                delay(2000);
                 LoadingAreaDobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 redCount--;
@@ -204,12 +246,17 @@ void RetrieveBlock(Colour retrieveColour)
             else if(blueCount == 1)
             {
                 StorageBay2UpDobot();
+                delay(2000);
                 StorageBay2Dobot();
+                delay(2000);
                 SuckOnDobot();
                 delay(2000);
                 StorageBay2UpDobot();
+                delay(2000);
                 LoadingAreaUpDobot();
+                delay(2000);
                 LoadingAreaDobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 blueCount--;
@@ -217,12 +264,17 @@ void RetrieveBlock(Colour retrieveColour)
             else if(blueCount == 2)
             {
                 StorageBay2UpDobot();
+                delay(2000);
                 StorageBay2Stack2Dobot();
+                delay(2000);
                 SuckOnDobot();
                 delay(2000);
                 StorageBay2UpDobot();
+                delay(2000);
                 LoadingAreaUpDobot();
+                delay(2000);
                 LoadingAreaDobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 blueCount--;
@@ -230,12 +282,17 @@ void RetrieveBlock(Colour retrieveColour)
             else if(blueCount == 3)
             {
                 StorageBay2UpDobot();
+                delay(2000);
                 StorageBay2Stack3Dobot();
+                delay(2000);
                 SuckOnDobot();
                 delay(2000);
                 StorageBay2UpDobot();
+                delay(2000);
                 LoadingAreaUpDobot();
+                delay(2000);
                 LoadingAreaDobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 blueCount--;
@@ -252,12 +309,17 @@ void RetrieveBlock(Colour retrieveColour)
             else if(greenCount == 1)
             {
                 StorageBay3UpDobot();
+                delay(2000);
                 StorageBay3Dobot();
+                delay(2000);
                 SuckOnDobot();
                 delay(2000);
                 StorageBay3UpDobot();
+                delay(2000);
                 LoadingAreaUpDobot();
+                delay(2000);
                 LoadingAreaDobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 greenCount--;
@@ -265,12 +327,17 @@ void RetrieveBlock(Colour retrieveColour)
             else if(greenCount == 2)
             {
                 StorageBay3UpDobot();
+                delay(2000);
                 StorageBay3Stack2Dobot();
+                delay(2000);
                 SuckOnDobot();
                 delay(2000);
                 StorageBay3UpDobot();
+                delay(2000);
                 LoadingAreaUpDobot();
+                delay(2000);
                 LoadingAreaDobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 greenCount--;
@@ -278,12 +345,17 @@ void RetrieveBlock(Colour retrieveColour)
             else if(greenCount == 3)
             {
                 StorageBay3UpDobot();
+                delay(2000);
                 StorageBay3Stack3Dobot();
+                delay(2000);
                 SuckOnDobot();
                 delay(2000);
                 StorageBay3UpDobot();
+                delay(2000);
                 LoadingAreaUpDobot();
+                delay(2000);
                 LoadingAreaDobot();
+                delay(2000);
                 SuckOffDobot();
                 delay(2000);
                 greenCount--;
@@ -293,4 +365,5 @@ void RetrieveBlock(Colour retrieveColour)
     }
     LoadingAreaUpDobot();
     delay(2000);
+
 }
