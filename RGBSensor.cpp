@@ -31,10 +31,9 @@ void ColourSensorInit() {
     2% = S0 LOW, S1 HIGH
     0% = S0 LOW, S1 LOW
     */
-   Serial.begin(9600); // Start the serial communication for debugging, remove after testing is complete
 }
-// replace "void loop()" with "Colour DetectColour()" to return the detected colour to the main program
-void loop() {
+
+Colour DetectColour() {
     // Read the frequency of the red colour
     digitalWrite(S2, LOW);
     digitalWrite(S3, LOW);
@@ -55,31 +54,20 @@ void loop() {
     digitalWrite(S3, LOW);
     clearFrequency = pulseIn(sensorOut, HIGH);
 
-/* Implement once Values are known, replace xx with the actual values for red, green, and blue frequencies
-    redFrequency = map(redFrequency, xx, xx, 0, 255);
-    greenFrequency = map(greenFrequency, xx, xx, 0, 255);
-    blueFrequency = map(blueFrequency, xx, xx, 0, 255);
-*/
+    redFrequency = map(redFrequency, 100, 30, 0, 255);
+    greenFrequency = map(greenFrequency, 100, 40, 0, 255);
+    blueFrequency = map(blueFrequency, 80, 35, 0, 255);
 
-/* Implement once Values are known, replace xx with the actual values for red, green, and blue frequencies
-    if (redFrequency > greenFrequency && redFrequency > blueFrequency) {
+    if (redFrequency >= 220 && greenFrequency <= 180 && blueFrequency <= 160) {
         return RED;
-    } else if (greenFrequency > redFrequency && greenFrequency > blueFrequency) {
+    } else if (greenFrequency >= 200 && redFrequency <= 100 && blueFrequency <= 100) {
         return GREEN;
-    } else if (blueFrequency > redFrequency && blueFrequency > greenFrequency) {
+    } else if (blueFrequency >= 220 && greenFrequency <= 220 && redFrequency <= 30) {
         return BLUE;
     } else {
         return NONE;
     }
-*/
-// Comment out below code once the above is implemented, this is just for testing purposes
-    Serial.print("Red: ");
-    Serial.print(redFrequency);
-    Serial.print(" | Green: ");
-    Serial.print(greenFrequency);
-    Serial.print(" | Blue: ");
-    Serial.println(blueFrequency);
-
-    delay(1000); // Delay for 1 second before the next reading
 }
+
+
 
