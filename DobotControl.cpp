@@ -292,8 +292,8 @@ void ColourSensorPositionDobot(){
         3,                  //Ctrl (Checksum = 87)
         1,                  //Mode (Checksum = 88)
         20,73,66,67         //X (Checksum = 314)
-        231,65,129,195      //Y (Checksum = 934)
-        80,29,64,64         //Z (Checksum = 1171)
+        231,65,129,195,     //Y (Checksum = 934)
+        80,29,64,64'        //Z (Checksum = 1171)
         0,0,0,0,            //R (Checksum = 1171)
         109};               //Checksum (1171 mod 256)
                             //256 x 4 = 1024
@@ -301,3 +301,4 @@ void ColourSensorPositionDobot(){
                             //256 - 147 = 109
     dobot.commandFrame(coloursensorposition);
 }
+
